@@ -16,7 +16,7 @@ Meeting Notes can be found in the [./meeting-notes](./meeting-notes/) folder.
 
 The voting members and the chair are listed under [OWNERS.md](./OWNERS.md).
 
-For more information, see [Project Charter](./CHARTER.md) and the [GOVERNANCE.md](./GOVERNANCE.md) pages.
+For more information, see the [Project Charter](./CHARTER.md), its [official PDF](https://lfx-cdn-prod.s3.us-east-1.amazonaws.com/project-artifacts/open-resource-discovery/open-resource-discovery_Charter.pdf?v=1782924071086), and the [GOVERNANCE.md](./GOVERNANCE.md) page.
 
 ## Repository Automation
 
