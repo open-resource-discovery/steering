@@ -28,3 +28,5 @@ Any proposal to enable GitHub Actions should document the automation need for ma
 ## Licensing
 
 Copyright 2026 SAP SE or an SAP affiliated Company and open-resource-discovery/steering contributors.
+
+This repository is licensed under the [Apache License, Version 2.0](./LICENSE).
